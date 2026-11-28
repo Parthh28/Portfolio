@@ -69,7 +69,7 @@ export default function OriginChapter() {
             {/* Comic Portrait Frame */}
             <div className="relative w-full aspect-[4/4.3] border-[3px] border-[#111114] overflow-hidden bg-[#1b1f2a] group">
               <img
-                src={assetPath("/me.jpg")}
+                src={assetPath("/Me.jpg")}
                 alt="Parth Mehta portrait"
                 style={{ objectPosition: "50% 62%" }}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
