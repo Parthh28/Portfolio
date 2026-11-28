@@ -1,10 +1,14 @@
 import type { NextConfig } from "next";
 
-const isProd = process.env.NODE_ENV === "production";
+const isGithubPages = process.env.GITHUB_ACTIONS === "true";
+const basePath = isGithubPages ? "/Portfolio" : "";
 
 const nextConfig: NextConfig = {
-  output: "export",
-  basePath: isProd ? "/Portfolio" : "",
+  ...(isGithubPages ? { output: "export" } : {}),
+  basePath,
+  env: {
+    NEXT_PUBLIC_BASE_PATH: basePath,
+  },
   images: {
     unoptimized: true,
   },
