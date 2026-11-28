@@ -4,19 +4,19 @@ import "./globals.css";
 import SmoothScroll from "@/components/SmoothScroll";
 
 const bangers = Bangers({
-  variable: "--font-v2-comic",
+  variable: "--font-bangers",
   subsets: ["latin"],
   weight: ["400"],
 });
 
 const spaceGrotesk = Space_Grotesk({
-  variable: "--font-v2-sans",
+  variable: "--font-space-grotesk",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
 });
 
 const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-v2-mono",
+  variable: "--font-jetbrains-mono",
   subsets: ["latin"],
   weight: ["400", "500", "700"],
 });
@@ -35,7 +35,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${bangers.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} v2-root antialiased min-h-screen bg-[#F4EFE6] text-[#111114] selection:bg-[#D90429] selection:text-white`}
+        className={`${bangers.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} comic-root antialiased min-h-screen bg-[#F4EFE6] text-[#111114] selection:bg-[#D90429] selection:text-white`}
       >
         <SmoothScroll>{children}</SmoothScroll>
       </body>

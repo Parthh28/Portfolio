@@ -57,7 +57,7 @@ function MissionCard({ mission }: { mission: (typeof MISSIONS)[0] }) {
     <article className="w-full lg:w-[540px] shrink-0 bg-[#FFFDF7] text-[#111114] comic-panel flex flex-col overflow-hidden group">
       {/* Top Issue Strip */}
       <div
-        className="px-5 py-2.5 flex items-center justify-between text-white font-v2-mono text-[11px] font-bold uppercase tracking-widest border-b-[3px] border-[#111114]"
+        className="px-5 py-2.5 flex items-center justify-between text-white font-comic-mono text-[11px] font-bold uppercase tracking-widest border-b-[3px] border-[#111114]"
         style={{ backgroundColor: mission.accent }}
       >
         <span>{mission.code}</span>
@@ -71,7 +71,7 @@ function MissionCard({ mission }: { mission: (typeof MISSIONS)[0] }) {
           alt={mission.title}
           className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
         />
-        <span className="absolute top-3 left-3 px-2.5 py-0.5 bg-[#FFD60A] text-[#111114] font-v2-comic text-xl border-2 border-[#111114] shadow-[3px_3px_0px_#111114]">
+        <span className="absolute top-3 left-3 px-2.5 py-0.5 bg-[#FFD60A] text-[#111114] font-comic-display text-xl border-2 border-[#111114] shadow-[3px_3px_0px_#111114]">
           #{mission.num}
         </span>
       </div>
@@ -79,10 +79,10 @@ function MissionCard({ mission }: { mission: (typeof MISSIONS)[0] }) {
       {/* Content */}
       <div className="p-6 flex-1 flex flex-col justify-between">
         <div>
-          <h3 className="font-v2-comic text-3xl sm:text-4xl text-[#111114] tracking-wide mb-2 group-hover:text-[#D90429] transition-colors">
+          <h3 className="font-comic-display text-3xl sm:text-4xl text-[#111114] tracking-wide mb-2 group-hover:text-[#D90429] transition-colors">
             {mission.title}
           </h3>
-          <p className="font-v2-sans text-sm text-[#111114]/80 leading-relaxed mb-5">
+          <p className="font-comic-body text-sm text-[#111114]/80 leading-relaxed mb-5">
             {mission.description}
           </p>
         </div>
@@ -92,7 +92,7 @@ function MissionCard({ mission }: { mission: (typeof MISSIONS)[0] }) {
             {mission.stack.map((tech) => (
               <span
                 key={tech}
-                className="px-2.5 py-1 bg-[#F4EFE6] border border-[#111114] font-v2-mono text-[10px] font-bold uppercase"
+                className="px-2.5 py-1 bg-[#F4EFE6] border border-[#111114] font-comic-mono text-[10px] font-bold uppercase"
               >
                 {tech}
               </span>
@@ -103,7 +103,7 @@ function MissionCard({ mission }: { mission: (typeof MISSIONS)[0] }) {
             href={mission.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-4 py-2 bg-[#111114] text-[#FFD60A] hover:bg-[#D90429] hover:text-white font-v2-mono text-xs font-bold uppercase tracking-wider transition-colors"
+            className="inline-flex items-center gap-1.5 px-4 py-2 bg-[#111114] text-[#FFD60A] hover:bg-[#D90429] hover:text-white font-comic-mono text-xs font-bold uppercase tracking-wider transition-colors"
           >
             <span>Launch</span>
             <ExternalLink className="w-3.5 h-3.5" />
@@ -126,25 +126,25 @@ export default function MissionsChapter() {
 
   return (
     <section
-      id="v2-missions"
+      id="projects"
       className="relative bg-[#111114] text-[#FFFDF7] border-b-[4px] border-[#111114]"
     >
       {/* Desktop: Pinned Vertical-to-Horizontal Comic Reel */}
       <div ref={trackRef} className="hidden lg:block relative h-[250vh]">
         <div className="sticky top-16 h-[calc(100vh-4rem)] overflow-hidden flex flex-col justify-center px-8">
-          <div className="absolute inset-0 v2-halftone-light opacity-25 pointer-events-none" />
+          <div className="absolute inset-0 comic-halftone-light opacity-25 pointer-events-none" />
 
           {/* Header */}
           <div className="relative z-10 max-w-7xl mx-auto w-full flex items-end justify-between mb-8">
             <div>
-              <span className="inline-block v2-caption-box px-3 py-1 font-v2-mono text-xs font-bold uppercase tracking-widest mb-3">
+              <span className="inline-block comic-caption-box px-3 py-1 font-comic-mono text-xs font-bold uppercase tracking-widest mb-3">
                 CHAPTER 04 // SHIPPED PROJECTS
               </span>
-              <h2 className="font-v2-comic text-6xl text-[#FFFDF7] v2-comic-stroke uppercase leading-none">
+              <h2 className="font-comic-display text-6xl text-[#FFFDF7] comic-stroke uppercase leading-none">
                 FEATURED <span className="text-[#D90429]">MISSIONS</span>
               </h2>
             </div>
-            <div className="flex items-center gap-2 font-v2-mono text-xs text-[#FFD60A] uppercase tracking-widest">
+            <div className="flex items-center gap-2 font-comic-mono text-xs text-[#FFD60A] uppercase tracking-widest">
               <span>SCROLL TO SLIDE COMIC STRIP</span>
               <ArrowRight className="w-4 h-4" />
             </div>
@@ -165,10 +165,10 @@ export default function MissionsChapter() {
       {/* Mobile & Tablet: Clean Vertical Stack */}
       <div className="lg:hidden py-20 px-4 sm:px-6 relative">
         <div className="max-w-3xl mx-auto">
-          <span className="inline-block v2-caption-box px-3 py-1 font-v2-mono text-xs font-bold uppercase tracking-widest mb-3">
+          <span className="inline-block comic-caption-box px-3 py-1 font-comic-mono text-xs font-bold uppercase tracking-widest mb-3">
             CHAPTER 04 // SHIPPED PROJECTS
           </span>
-          <h2 className="font-v2-comic text-5xl text-[#FFFDF7] v2-comic-stroke uppercase leading-none mb-10">
+          <h2 className="font-comic-display text-5xl text-[#FFFDF7] comic-stroke uppercase leading-none mb-10">
             FEATURED <span className="text-[#D90429]">MISSIONS</span>
           </h2>
 

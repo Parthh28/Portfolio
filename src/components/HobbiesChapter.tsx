@@ -67,23 +67,23 @@ export default function HobbiesChapter() {
 
   return (
     <section
-      id="v2-hobbies"
+      id="hobbies"
       className="relative py-24 px-4 sm:px-6 bg-[#F4EFE6] text-[#111114] border-b-[4px] border-[#111114] overflow-hidden"
     >
-      <div className="absolute inset-0 v2-halftone-crimson opacity-35 pointer-events-none" />
+      <div className="absolute inset-0 comic-halftone-crimson opacity-35 pointer-events-none" />
 
       <div className="relative z-10 max-w-7xl mx-auto">
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
           <div>
-            <span className="inline-block v2-caption-box px-3 py-1 font-v2-mono text-xs font-bold uppercase tracking-widest mb-3">
+            <span className="inline-block comic-caption-box px-3 py-1 font-comic-mono text-xs font-bold uppercase tracking-widest mb-3">
               CHAPTER 05 // OFF-DUTY LIFE
             </span>
-            <h2 className="font-v2-comic text-5xl sm:text-7xl text-[#111114] uppercase leading-none">
+            <h2 className="font-comic-display text-5xl sm:text-7xl text-[#111114] uppercase leading-none">
               BEYOND THE <span className="text-[#004E98]">MASK</span>
             </h2>
           </div>
-          <p className="font-v2-mono text-xs text-[#111114]/70 max-w-xs uppercase tracking-wider">
+          <p className="font-comic-mono text-xs text-[#111114]/70 max-w-xs uppercase tracking-wider">
             {"// HOBBIES, INTERESTS & THE SOUNDTRACK IN MY HEADPHONES"}
           </p>
         </div>
@@ -108,15 +108,15 @@ export default function HobbiesChapter() {
                   >
                     <hobby.icon className="w-6 h-6" />
                   </div>
-                  <span className="px-2.5 py-0.5 bg-[#FFD60A] text-[#111114] font-v2-comic text-lg border-2 border-[#111114] -rotate-6">
+                  <span className="px-2.5 py-0.5 bg-[#FFD60A] text-[#111114] font-comic-display text-lg border-2 border-[#111114] -rotate-6">
                     {hobby.sfx}
                   </span>
                 </div>
 
-                <h3 className="font-v2-comic text-2xl sm:text-3xl text-[#111114] mb-2">
+                <h3 className="font-comic-display text-2xl sm:text-3xl text-[#111114] mb-2">
                   {hobby.title}
                 </h3>
-                <p className="font-v2-sans text-sm text-[#111114]/80 leading-relaxed">
+                <p className="font-comic-body text-sm text-[#111114]/80 leading-relaxed">
                   {hobby.desc}
                 </p>
               </div>
@@ -140,17 +140,17 @@ export default function HobbiesChapter() {
               )}
             </button>
             <div>
-              <div className="flex items-center gap-2 font-v2-mono text-[10px] text-[#FFD60A] uppercase tracking-widest">
+              <div className="flex items-center gap-2 font-comic-mono text-[10px] text-[#FFD60A] uppercase tracking-widest">
                 <Volume2 className="w-3.5 h-3.5" />
                 <span>{playing ? "NOW SPINNING // SPIDER-VERSE OST" : "CLICK PLAY FOR BACKGROUND VIBES"}</span>
               </div>
-              <p className="font-v2-comic text-2xl sm:text-3xl tracking-wide leading-none mt-1">
+              <p className="font-comic-display text-2xl sm:text-3xl tracking-wide leading-none mt-1">
                 SUNFLOWER — POST MALONE &amp; SWAE LEE
               </p>
             </div>
           </div>
 
-          <div className="flex items-center gap-2 font-v2-mono text-xs text-white/70">
+          <div className="flex items-center gap-2 font-comic-mono text-xs text-white/70">
             <span className="px-3 py-1 bg-white/10 border border-white/20">
               Also on repeat: Starboy • Nightcall
             </span>

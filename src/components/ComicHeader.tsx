@@ -4,20 +4,20 @@ import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 
 const CHAPTERS = [
-  { id: "v2-origin", label: "v2-origin", ch: "01" },
-  { id: "v2-arsenal", label: "v2-arsenal", ch: "02" },
-  { id: "v2-education", label: "Edu & Certs", ch: "03" },
-  { id: "v2-missions", label: "v2-missions", ch: "04" },
-  { id: "v2-hobbies", label: "v2-hobbies", ch: "05" },
-  { id: "v2-signal", label: "v2-signal", ch: "06" },
+  { id: "origin", label: "origin", ch: "01" },
+  { id: "skills", label: "skills", ch: "02" },
+  { id: "education", label: "Education", ch: "03" },
+  { id: "projects", label: "projects", ch: "04" },
+  { id: "hobbies", label: "hobbies", ch: "05" },
+  { id: "contact", label: "contact", ch: "06" },
 ];
 
 export default function ComicHeader() {
-  const [activeId, setActiveId] = useState("v2-cover");
+  const [activeId, setActiveId] = useState("home");
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const ids = ["v2-cover", ...CHAPTERS.map((c) => c.id)];
+    const ids = ["home", ...CHAPTERS.map((c) => c.id)];
     const elements = ids
       .map((id) => document.getElementById(id))
       .filter((el): el is HTMLElement => Boolean(el));
@@ -41,14 +41,14 @@ export default function ComicHeader() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
         {/* Comic Issue Masthead */}
         <a
-          href="#v2-cover"
+          href="#home"
           className="flex items-center gap-2.5 group shrink-0"
         >
-          <span className="px-2.5 py-0.5 bg-[#D90429] text-white font-v2-comic text-lg border-2 border-[#111114] shadow-[2px_2px_0px_#111114] group-hover:-rotate-3 transition-transform">
+          <span className="px-2.5 py-0.5 bg-[#D90429] text-white font-comic-display text-lg border-2 border-[#111114] shadow-[2px_2px_0px_#111114] group-hover:-rotate-3 transition-transform">
             PM
           </span>
-          <span className="font-v2-comic text-2xl sm:text-3xl text-[#111114] tracking-wide">
-            PARTH<span className="text-[#D90429]">.</span>DEV
+          <span className="font-comic-display text-2xl sm:text-3xl text-[#111114] tracking-wide">
+            PARTH
           </span>
         </a>
 
@@ -60,7 +60,7 @@ export default function ComicHeader() {
               <a
                 key={item.id}
                 href={`#${item.id}`}
-                className={`px-3 py-1.5 font-v2-mono text-xs font-bold uppercase tracking-wider border-2 transition-all ${
+                className={`px-3 py-1.5 font-comic-mono text-xs font-bold uppercase tracking-wider border-2 transition-all ${
                   isActive
                     ? "bg-[#FFD60A] text-[#111114] border-[#111114] shadow-[3px_3px_0px_#111114] -translate-y-0.5"
                     : "border-transparent text-[#111114]/75 hover:text-[#D90429] hover:border-[#111114]/20"
@@ -92,7 +92,7 @@ export default function ComicHeader() {
               key={item.id}
               href={`#${item.id}`}
               onClick={() => setOpen(false)}
-              className={`flex items-center justify-between px-4 py-2.5 font-v2-mono text-xs font-bold uppercase border-2 border-[#111114] ${
+              className={`flex items-center justify-between px-4 py-2.5 font-comic-mono text-xs font-bold uppercase border-2 border-[#111114] ${
                 activeId === item.id
                   ? "bg-[#FFD60A] text-[#111114] shadow-[3px_3px_0px_#111114]"
                   : "bg-[#F4EFE6] text-[#111114]"

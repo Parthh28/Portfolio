@@ -1,16 +1,16 @@
 "use client";
 
 import { useState } from "react";
-import ComicIssueIntro from "@/components/v2/ComicIssueIntro";
-import ComicHeader from "@/components/v2/ComicHeader";
-import HeroChapter from "@/components/v2/HeroChapter";
-import OriginChapter from "@/components/v2/OriginChapter";
-import ArsenalChapter from "@/components/v2/ArsenalChapter";
-import EducationCertsChapter from "@/components/v2/EducationCertsChapter";
-import MissionsChapter from "@/components/v2/MissionsChapter";
-import HobbiesChapter from "@/components/v2/HobbiesChapter";
-import SignalFooterChapter from "@/components/v2/SignalFooterChapter";
-import Footer from "@/components/v2/Footer";
+import ComicIssueIntro from "@/components/ComicIssueIntro";
+import ComicHeader from "@/components/ComicHeader";
+import HeroChapter from "@/components/HeroChapter";
+import OriginChapter from "@/components/OriginChapter";
+import ArsenalChapter from "@/components/ArsenalChapter";
+import EducationCertsChapter from "@/components/EducationCertsChapter";
+import MissionsChapter from "@/components/MissionsChapter";
+import HobbiesChapter from "@/components/HobbiesChapter";
+import SignalFooterChapter from "@/components/SignalFooterChapter";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   const [introDone, setIntroDone] = useState(false);

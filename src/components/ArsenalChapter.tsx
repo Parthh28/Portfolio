@@ -101,19 +101,19 @@ export default function ArsenalChapter() {
 
   return (
     <section
-      id="v2-arsenal"
+      id="skills"
       className="relative py-24 px-4 sm:px-6 bg-[#F4EFE6] text-[#111114] border-b-[4px] border-[#111114] overflow-hidden"
     >
-      <div className="absolute inset-0 v2-halftone-dark opacity-[0.06] pointer-events-none" />
+      <div className="absolute inset-0 comic-halftone-dark opacity-[0.06] pointer-events-none" />
 
       <div className="relative z-10 max-w-7xl mx-auto">
         {/* Chapter Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
           <div>
-            <span className="inline-block v2-caption-box px-3 py-1 font-v2-mono text-xs font-bold uppercase tracking-widest mb-3">
+            <span className="inline-block comic-caption-box px-3 py-1 font-comic-mono text-xs font-bold uppercase tracking-widest mb-3">
               CHAPTER 02 // THINGS I KNOW
             </span>
-            <h2 className="font-v2-comic text-5xl sm:text-7xl text-[#111114] uppercase leading-none">
+            <h2 className="font-comic-display text-5xl sm:text-7xl text-[#111114] uppercase leading-none">
               THE SPIDER <span className="text-[#D90429]">ARSENAL</span>
             </h2>
           </div>
@@ -127,7 +127,7 @@ export default function ArsenalChapter() {
                   key={label}
                   type="button"
                   onClick={() => setActiveCat(label)}
-                  className={`inline-flex items-center gap-2 px-3.5 py-2 font-v2-mono text-xs font-bold uppercase tracking-wider border-2 border-[#111114] transition-all cursor-pointer ${
+                  className={`inline-flex items-center gap-2 px-3.5 py-2 font-comic-mono text-xs font-bold uppercase tracking-wider border-2 border-[#111114] transition-all cursor-pointer ${
                     active
                       ? "bg-[#D90429] text-white shadow-[4px_4px_0px_#111114] -translate-y-0.5"
                       : "bg-[#FFFDF7] text-[#111114] hover:bg-[#FFD60A]"
@@ -160,22 +160,22 @@ export default function ArsenalChapter() {
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-3">
                     <span
-                      className="px-2.5 py-0.5 text-white font-v2-mono text-[10px] font-bold uppercase tracking-widest"
+                      className="px-2.5 py-0.5 text-white font-comic-mono text-[10px] font-bold uppercase tracking-widest"
                       style={{ backgroundColor: skill.accent }}
                     >
                       {skill.tag}
                     </span>
-                    <span className="font-v2-mono text-[10px] font-bold uppercase text-[#111114]/50">
+                    <span className="font-comic-mono text-[10px] font-bold uppercase text-[#111114]/50">
                       {skill.category === "Leadership & Events"
                         ? "LEADERSHIP"
                         : skill.category}
                     </span>
                   </div>
 
-                  <h3 className="font-v2-comic text-2xl text-[#111114] tracking-wide mb-2 group-hover:text-[#D90429] transition-colors">
+                  <h3 className="font-comic-display text-2xl text-[#111114] tracking-wide mb-2 group-hover:text-[#D90429] transition-colors">
                     {skill.name}
                   </h3>
-                  <p className="font-v2-sans text-xs sm:text-sm text-[#111114]/75 leading-relaxed mb-5">
+                  <p className="font-comic-body text-xs sm:text-sm text-[#111114]/75 leading-relaxed mb-5">
                     {skill.desc}
                   </p>
                 </div>
@@ -185,7 +185,7 @@ export default function ArsenalChapter() {
                   {skill.highlights.map((chip) => (
                     <span
                       key={chip}
-                      className="px-2 py-0.5 bg-[#F4EFE6] border border-[#111114] font-v2-mono text-[10px] font-bold uppercase text-[#111114]"
+                      className="px-2 py-0.5 bg-[#F4EFE6] border border-[#111114] font-comic-mono text-[10px] font-bold uppercase text-[#111114]"
                     >
                       {chip}
                     </span>

@@ -84,7 +84,7 @@ export default function ComicIssueIntro({ onComplete }: ComicIssueIntroProps) {
             transition={{ duration: 0.85, ease: [0.76, 0, 0.24, 1] }}
             className="absolute top-0 inset-x-0 h-1/2 bg-[#111114] border-b-[3px] border-[#D90429] overflow-hidden"
           >
-            <div className="absolute inset-0 v2-halftone-light opacity-25" />
+            <div className="absolute inset-0 comic-halftone-light opacity-25" />
             <svg
               viewBox="0 0 240 240"
               className="absolute top-0 left-0 w-44 sm:w-60 h-44 sm:h-60 opacity-30 pointer-events-none"
@@ -109,7 +109,7 @@ export default function ComicIssueIntro({ onComplete }: ComicIssueIntroProps) {
             transition={{ duration: 0.85, ease: [0.76, 0, 0.24, 1] }}
             className="absolute bottom-0 inset-x-0 h-1/2 bg-[#111114] border-t-[3px] border-[#004E98] overflow-hidden"
           >
-            <div className="absolute inset-0 v2-halftone-light opacity-25" />
+            <div className="absolute inset-0 comic-halftone-light opacity-25" />
             <svg
               viewBox="0 0 240 240"
               className="absolute bottom-0 right-0 w-44 sm:w-60 h-44 sm:h-60 opacity-30 rotate-180 pointer-events-none"
@@ -268,11 +268,11 @@ export default function ComicIssueIntro({ onComplete }: ComicIssueIntroProps) {
                 />
               </motion.svg>
 
-              <div className="v2-caption-box px-4 py-1 font-v2-mono text-[10px] sm:text-xs font-bold uppercase tracking-[0.22em] mb-4">
+              <div className="comic-caption-box px-4 py-1 font-comic-mono text-[10px] sm:text-xs font-bold uppercase tracking-[0.22em] mb-4">
                 WITH GREAT CODE COMES GREAT UX
               </div>
 
-              <h1 className="font-v2-comic text-6xl sm:text-8xl md:text-9xl text-[#FFFDF7] uppercase leading-[0.9] tracking-wider drop-shadow-[6px_6px_0px_#D90429]">
+              <h1 className="font-comic-display text-6xl sm:text-8xl md:text-9xl text-[#FFFDF7] uppercase leading-[0.9] tracking-wider drop-shadow-[6px_6px_0px_#D90429]">
                 PARTH <span className="text-[#D90429] drop-shadow-[5px_5px_0px_#FFFDF7]">MEHTA</span>
               </h1>
 
@@ -280,7 +280,7 @@ export default function ComicIssueIntro({ onComplete }: ComicIssueIntroProps) {
                 initial={{ y: 14, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ delay: 0.28, duration: 0.35 }}
-                className="mt-5 px-5 py-2 bg-[#004E98] text-[#FFFDF7] border-2 border-[#FFFDF7] shadow-[4px_4px_0px_#FFD60A] font-v2-mono text-xs sm:text-sm font-bold uppercase tracking-[0.2em]"
+                className="mt-5 px-5 py-2 bg-[#004E98] text-[#FFFDF7] border-2 border-[#FFFDF7] shadow-[4px_4px_0px_#FFD60A] font-comic-mono text-xs sm:text-sm font-bold uppercase tracking-[0.2em]"
               >
                 SPINNING IDEAS INTO THE WEB
               </motion.div>
@@ -290,7 +290,7 @@ export default function ComicIssueIntro({ onComplete }: ComicIssueIntroProps) {
           {/* Bottom Metadata */}
           <motion.div
             animate={phase === "split" ? { opacity: 0 } : { opacity: 1 }}
-            className="fixed bottom-5 inset-x-6 z-[110] flex items-center justify-between font-v2-mono text-[10px] sm:text-[11px] font-bold text-white/65 uppercase tracking-widest pointer-events-none"
+            className="fixed bottom-5 inset-x-6 z-[110] flex items-center justify-between font-comic-mono text-[10px] sm:text-[11px] font-bold text-white/65 uppercase tracking-widest pointer-events-none"
           >
             <span>EARTH-616 // FRIENDLY NEIGHBORHOOD DEV</span>
             <span>ENTERING PORTFOLIO...</span>

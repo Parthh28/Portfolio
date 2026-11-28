@@ -25,7 +25,7 @@ export default function Footer() {
       style={{ backgroundColor: "#0B0C10", color: "#FFFDF7" }}
       className="relative bg-zinc-950 text-white border-t-[4px] border-[#D90429] overflow-hidden"
     >
-      <div className="absolute inset-0 v2-halftone-light opacity-15 pointer-events-none" />
+      <div className="absolute inset-0 comic-halftone-light opacity-15 pointer-events-none" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-12">
         {/* Main Row */}
@@ -33,20 +33,20 @@ export default function Footer() {
           {/* Left: Identity & Availability */}
           <div className="space-y-3">
             <div className="flex items-center gap-3">
-              <span className="px-2.5 py-0.5 bg-[#D90429] text-white font-v2-comic text-lg border-2 border-[#FFFDF7] shadow-[3px_3px_0px_#FFD60A]">
+              <span className="px-2.5 py-0.5 bg-[#D90429] text-white font-comic-display text-lg border-2 border-[#FFFDF7] shadow-[3px_3px_0px_#FFD60A]">
                 PM
               </span>
-              <span className="font-v2-comic text-3xl text-[#FFFDF7] tracking-wide">
+              <span className="font-comic-display text-3xl text-[#FFFDF7] tracking-wide">
                 PARTH <span className="text-[#D90429]">MEHTA</span>
               </span>
             </div>
 
-            <p className="font-v2-sans text-sm text-white/75 max-w-md leading-relaxed">
+            <p className="font-comic-body text-sm text-white/75 max-w-md leading-relaxed">
               Web Developer, UI/UX Designer &amp; Event Leader pursuing BCA (AI &amp; ML)
               at Reva University.
             </p>
 
-            <div className="flex flex-wrap items-center gap-4 pt-1 font-v2-mono text-xs text-white/70">
+            <div className="flex flex-wrap items-center gap-4 pt-1 font-comic-mono text-xs text-white/70">
               <span className="inline-flex items-center gap-1.5">
                 <MapPin className="w-3.5 h-3.5 text-[#D90429]" />
                 Bengaluru, India
@@ -62,7 +62,7 @@ export default function Footer() {
           <div className="flex flex-col md:items-end gap-4">
             <a
               href="mailto:parth.mehta2801@gmail.com"
-              className="font-v2-mono text-sm text-white/85 hover:text-[#FFD60A] transition-colors"
+              className="font-comic-mono text-sm text-white/85 hover:text-[#FFD60A] transition-colors"
             >
               parth.mehta2801@gmail.com
             </a>
@@ -82,9 +82,9 @@ export default function Footer() {
               ))}
 
               <a
-                href="#v2-cover"
+                href="#home"
                 aria-label="Back to top"
-                className="ml-1 inline-flex items-center gap-1.5 px-3.5 h-10 bg-[#FFD60A] text-[#111114] hover:bg-[#D90429] hover:text-white font-v2-mono text-xs font-bold uppercase tracking-wider border-2 border-[#111114] transition-colors"
+                className="ml-1 inline-flex items-center gap-1.5 px-3.5 h-10 bg-[#FFD60A] text-[#111114] hover:bg-[#D90429] hover:text-white font-comic-mono text-xs font-bold uppercase tracking-wider border-2 border-[#111114] transition-colors"
               >
                 <span>Top</span>
                 <ArrowUp className="w-3.5 h-3.5" />
@@ -94,7 +94,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Copyright Row */}
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 font-v2-mono text-xs text-white/55">
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 font-comic-mono text-xs text-white/55">
           <p>© {year} Parth Mehta. All rights reserved.</p>
           <p>Designed &amp; built with Next.js, Tailwind CSS &amp; Framer Motion</p>
         </div>

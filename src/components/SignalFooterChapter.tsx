@@ -92,18 +92,18 @@ export default function SignalFooterChapter() {
 
   return (
     <section
-      id="v2-signal"
+      id="contact"
       className="relative py-24 px-4 sm:px-6 bg-[#111114] text-[#FFFDF7] overflow-hidden"
     >
-      <div className="absolute inset-0 v2-halftone-light opacity-25 pointer-events-none" />
+      <div className="absolute inset-0 comic-halftone-light opacity-25 pointer-events-none" />
 
       <div className="relative z-10 max-w-7xl mx-auto">
         {/* Header */}
         <div className="mb-14">
-          <span className="inline-block v2-caption-box px-3 py-1 font-v2-mono text-xs font-bold uppercase tracking-widest mb-3">
+          <span className="inline-block comic-caption-box px-3 py-1 font-comic-mono text-xs font-bold uppercase tracking-widest mb-3">
             CHAPTER 06 // SEND THE SIGNAL
           </span>
-          <h2 className="font-v2-comic text-5xl sm:text-7xl text-[#FFFDF7] v2-comic-stroke uppercase leading-none">
+          <h2 className="font-comic-display text-5xl sm:text-7xl text-[#FFFDF7] comic-stroke uppercase leading-none">
             LET&apos;S BUILD SOMETHING <span className="text-[#FFD60A]">AMAZING</span>
           </h2>
         </div>
@@ -122,10 +122,10 @@ export default function SignalFooterChapter() {
                   <div className="w-16 h-16 mx-auto bg-[#FFD60A] border-[3px] border-[#111114] shadow-[4px_4px_0px_#111114] flex items-center justify-center">
                     <CheckCircle2 className="w-9 h-9 text-[#111114]" />
                   </div>
-                  <h3 className="font-v2-comic text-4xl text-[#D90429]">
+                  <h3 className="font-comic-display text-4xl text-[#D90429]">
                     THWIP! SIGNAL RECEIVED!
                   </h3>
-                  <p className="font-v2-sans text-sm sm:text-base text-[#111114]/80 max-w-md mx-auto">
+                  <p className="font-comic-body text-sm sm:text-base text-[#111114]/80 max-w-md mx-auto">
                     Thanks for reaching out! I&apos;ll get back to you as soon as I swing back to my desk.
                   </p>
                   <button
@@ -134,7 +134,7 @@ export default function SignalFooterChapter() {
                       setForm({ name: "", email: "", message: "" });
                       setStatus("idle");
                     }}
-                    className="mt-2 px-5 py-2.5 bg-[#111114] text-[#FFD60A] font-v2-mono text-xs font-bold uppercase tracking-widest cursor-pointer"
+                    className="mt-2 px-5 py-2.5 bg-[#111114] text-[#FFD60A] font-comic-mono text-xs font-bold uppercase tracking-widest cursor-pointer"
                   >
                     Send Another Message
                   </button>
@@ -146,16 +146,16 @@ export default function SignalFooterChapter() {
                   className="space-y-5"
                 >
                   <div className="flex items-center justify-between border-b-2 border-[#111114]/15 pb-3">
-                    <h3 className="font-v2-comic text-3xl text-[#111114]">
+                    <h3 className="font-comic-display text-3xl text-[#111114]">
                       DIRECT MESSAGE HQ
                     </h3>
-                    <span className="font-v2-mono text-[10px] font-bold uppercase px-2 py-0.5 bg-[#F4EFE6] border border-[#111114]">
+                    <span className="font-comic-mono text-[10px] font-bold uppercase px-2 py-0.5 bg-[#F4EFE6] border border-[#111114]">
                       OPEN FOR WORK
                     </span>
                   </div>
 
                   {errorText && (
-                    <div className="p-3 bg-[#D90429]/10 border-2 border-[#D90429] text-[#D90429] font-v2-mono text-xs font-bold flex items-center gap-2">
+                    <div className="p-3 bg-[#D90429]/10 border-2 border-[#D90429] text-[#D90429] font-comic-mono text-xs font-bold flex items-center gap-2">
                       <AlertCircle className="w-4 h-4 shrink-0" />
                       <span>{errorText}</span>
                     </div>
@@ -165,7 +165,7 @@ export default function SignalFooterChapter() {
                     <div>
                       <label
                         htmlFor="contact-name"
-                        className="block font-v2-mono text-xs font-bold uppercase tracking-wider mb-1.5"
+                        className="block font-comic-mono text-xs font-bold uppercase tracking-wider mb-1.5"
                       >
                         Your Name
                       </label>
@@ -175,13 +175,13 @@ export default function SignalFooterChapter() {
                         value={form.name}
                         onChange={(e) => setForm({ ...form, name: e.target.value })}
                         placeholder="Peter Parker"
-                        className="w-full px-4 py-3 bg-[#F4EFE6] border-2 border-[#111114] font-v2-sans text-sm focus:outline-none focus:bg-white focus:shadow-[3px_3px_0px_#D90429] transition-all"
+                        className="w-full px-4 py-3 bg-[#F4EFE6] border-2 border-[#111114] font-comic-body text-sm focus:outline-none focus:bg-white focus:shadow-[3px_3px_0px_#D90429] transition-all"
                       />
                     </div>
                     <div>
                       <label
                         htmlFor="contact-email"
-                        className="block font-v2-mono text-xs font-bold uppercase tracking-wider mb-1.5"
+                        className="block font-comic-mono text-xs font-bold uppercase tracking-wider mb-1.5"
                       >
                         Your Email
                       </label>
@@ -191,7 +191,7 @@ export default function SignalFooterChapter() {
                         value={form.email}
                         onChange={(e) => setForm({ ...form, email: e.target.value })}
                         placeholder="you@example.com"
-                        className="w-full px-4 py-3 bg-[#F4EFE6] border-2 border-[#111114] font-v2-sans text-sm focus:outline-none focus:bg-white focus:shadow-[3px_3px_0px_#D90429] transition-all"
+                        className="w-full px-4 py-3 bg-[#F4EFE6] border-2 border-[#111114] font-comic-body text-sm focus:outline-none focus:bg-white focus:shadow-[3px_3px_0px_#D90429] transition-all"
                       />
                     </div>
                   </div>
@@ -199,7 +199,7 @@ export default function SignalFooterChapter() {
                   <div>
                     <label
                       htmlFor="contact-message"
-                      className="block font-v2-mono text-xs font-bold uppercase tracking-wider mb-1.5"
+                      className="block font-comic-mono text-xs font-bold uppercase tracking-wider mb-1.5"
                     >
                       Mission Details
                     </label>
@@ -209,14 +209,14 @@ export default function SignalFooterChapter() {
                       value={form.message}
                       onChange={(e) => setForm({ ...form, message: e.target.value })}
                       placeholder="Tell me about your project, collaboration, or opportunity..."
-                      className="w-full px-4 py-3 bg-[#F4EFE6] border-2 border-[#111114] font-v2-sans text-sm resize-none focus:outline-none focus:bg-white focus:shadow-[3px_3px_0px_#D90429] transition-all"
+                      className="w-full px-4 py-3 bg-[#F4EFE6] border-2 border-[#111114] font-comic-body text-sm resize-none focus:outline-none focus:bg-white focus:shadow-[3px_3px_0px_#D90429] transition-all"
                     />
                   </div>
 
                   <button
                     type="submit"
                     disabled={status === "sending"}
-                    className="w-full py-3.5 bg-[#D90429] hover:bg-[#004E98] disabled:opacity-60 text-white font-v2-comic text-2xl tracking-wider uppercase comic-panel-sm flex items-center justify-center gap-2.5 transition-colors cursor-pointer"
+                    className="w-full py-3.5 bg-[#D90429] hover:bg-[#004E98] disabled:opacity-60 text-white font-comic-display text-2xl tracking-wider uppercase comic-panel-sm flex items-center justify-center gap-2.5 transition-colors cursor-pointer"
                   >
                     <span>{status === "sending" ? "SENDING SIGNAL..." : "FIRE WEB SIGNAL"}</span>
                     <Send className="w-5 h-5" />
@@ -228,7 +228,7 @@ export default function SignalFooterChapter() {
 
           {/* Right Column: Socials Network */}
           <div className="lg:col-span-5 space-y-4">
-            <div className="v2-caption-box px-3 py-1 font-v2-mono text-xs font-bold uppercase tracking-widest w-fit">
+            <div className="comic-caption-box px-3 py-1 font-comic-mono text-xs font-bold uppercase tracking-widest w-fit">
               SOCIAL CHANNELS // CONNECT
             </div>
 
@@ -248,10 +248,10 @@ export default function SignalFooterChapter() {
                     <social.icon className="w-5 h-5" />
                   </div>
                   <div className="min-w-0">
-                    <span className="font-v2-comic text-2xl leading-none block group-hover:text-[#D90429] transition-colors">
+                    <span className="font-comic-display text-2xl leading-none block group-hover:text-[#D90429] transition-colors">
                       {social.name}
                     </span>
-                    <span className="font-v2-mono text-xs text-[#111114]/70 block truncate mt-0.5">
+                    <span className="font-comic-mono text-xs text-[#111114]/70 block truncate mt-0.5">
                       {social.handle}
                     </span>
                   </div>
