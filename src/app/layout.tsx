@@ -1,43 +1,30 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Playfair_Display, Syncopate, Chakra_Petch, Share_Tech_Mono } from "next/font/google"; // Assuming these are available or I should swtich to Inter if not, but create-next-app included them.
+import { Bangers, Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import SmoothScroll from "@/components/SmoothScroll";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const playfair = Playfair_Display({
-  variable: "--font-playfair",
-  subsets: ["latin"],
-});
-
-const syncopate = Syncopate({
-  variable: "--font-syncopate",
-  subsets: ["latin"],
-  weight: ["400", "700"],
-});
-
-const chakraPetch = Chakra_Petch({
-  variable: "--font-chakra",
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-});
-
-const shareTechMono = Share_Tech_Mono({
-  variable: "--font-share-mono",
+const bangers = Bangers({
+  variable: "--font-v2-comic",
   subsets: ["latin"],
   weight: ["400"],
 });
 
+const spaceGrotesk = Space_Grotesk({
+  variable: "--font-v2-sans",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-v2-mono",
+  subsets: ["latin"],
+  weight: ["400", "500", "700"],
+});
+
 export const metadata: Metadata = {
-  title: "The Rooftop Crawler | Spider-Man Portfolio",
-  description: "A Spider-Man themed immersive portfolio experience.",
+  title: "Parth Mehta | Web Developer & UI/UX Designer",
+  description:
+    "Spinning ideas into the web — an interactive Spider-Man graphic-novel portfolio by Parth Mehta.",
 };
 
 export default function RootLayout({
@@ -48,11 +35,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${playfair.variable} ${syncopate.variable} ${chakraPetch.variable} ${shareTechMono.variable} antialiased bg-spider-black text-spider-white`}
+        className={`${bangers.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} v2-root antialiased min-h-screen bg-[#F4EFE6] text-[#111114] selection:bg-[#D90429] selection:text-white`}
       >
-        {children}
+        <SmoothScroll>{children}</SmoothScroll>
       </body>
     </html>
   );
 }
-
